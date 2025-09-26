@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketig-Organic - Frutas y Verduras Frescas</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!--favicon-->
+    <link rel="shortcut icon" href="img-svg/favicon.svg" type="image/x-icon">
+    <!--Tipografia-->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+
+    <style>
+        .product-card { transition: transform 0.2s; }
+        .product-card:hover { transform: scale(1.05); }
+        .offer-badge { position: absolute; top: 10px; right: 10px; background: #dc3545; color: white; padding: 5px 10px; border-radius: 20px; font-size: 0.8em; }
+        .navbar-brand {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-link, .form-control, .btn {
+        font-family: 'Open Sans', sans-serif;}
+        .text-purpura{
+            color: purple;
+        }
+        section {
+            scroll-margin-top: 80px;}
+
+
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand text-purpura fw-bold" href="index.html">
+            <img src="img-svg/favicon.svg" alt="logo" width="32" height="32">
+            Marketig-Organic
+        </a>
+
+        <!-- Barra de búsqueda -->
+        <!-- <form class="d-flex mx-auto w-75" style="max-width:650px;">
+            <div class="input-group input-group-lg shadow-sm">
+                <input type="search" 
+                       class="form-control border-0 rounded-start" 
+                       placeholder="Buscar frutas y verduras..." 
+                       aria-label="Buscar">
+                <button class="btn btn-light border-0 rounded-end" type="submit">
+                    <i class="bi bi-search text-success"></i>
+                </button>
+            </div>
+        </form> -->
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a href="#Inicio" class="nav-link text-purpura">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#productos" class="nav-link text-purpura">Productos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#ofertas" class="nav-link text-purpura">Ofertas</a>
+                </li>
+                <li class="nav-item">
+                    <a href="form.html" class="nav-link text-purpura">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </nav>
+
+    <section id="Inicio">
+        <div class="d-flex flex-column align-items-center">
+            <img src="https://tumercadoperu.com/wp-content/uploads/2024/03/1-Banner03.png" alt="los mejores productos" class="img-fluid mb-3">
+        </div>
+        <div class="position-relative d-flex flex-column mb-2 justify-content-end align-items-center h-100 mn-5">
+        <a href="#productos" class="btn btn-warning btn-lg mt-3">Explorar producto </a>
+        </div>
+    </section>
+  
+   
+    <!-- Categorías -->
+    <section class="py-4 bg-light" id="categorias">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold">Categorías Populares</h2>
+            <div id="categoriaCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                                      
+                            <div class="col-md-4 text-center mb-3">
+                                    <a href="frutas.html">
+                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1hZImRPa-PrC2oOkeyZkRHXnGet_tpeCn9Q&s" alt="Frutas" class="rounded-circle mx-auto mb-2" style="width: 100px; height: 100px; object-fit: cover;">
+                                    <a href="frutas.html" class="nav-link fw-bold text-purpura">Frutas Organicas</a></a>
+                                </div>
+
+                            <div class="col-md-4 text-center mb-3">
+                                <a href="verduras.html">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP6MN4Q9SRMDTsYXQZzHwjZ1lWGfP6cXTuYg&s" alt="Verduras" class="rounded-circle mx-auto mb-2" style="width: 100px; height: 100px; object-fit: cover;">
+                                <a href="verduras.html" class="nav-link fw-bold text-purpura">Verduras Organicas</a></a>
+                            </div>
+                            <div class="col-md-4 text-center mb-3">
+                                <a href="granos.html">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYPnYM6KaER9Ep4IhvywoSTPwkQ-AD8Rvt_Q&s" alt="Orgánicos" class="rounded-circle mx-auto mb-2" style="width: 100px; height: 100px; object-fit: cover;">
+                                <a href="granos.html" class="nav-link fw-bold text-purpura">Granos Organicas</a></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section id="productos" class="py-4">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Productos Destacados</h2>
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBaWVdRgnRojOzm3PJ47vHuFAgsnYTUqMGmQ&s" alt="Manzanas Rojas" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Manzanas Rojas Orgánicas</h5>
+                            <p class="card-text text-success fw-bold">S/ 5.00 / kg</p>
+                            <button onclick="window.location.href='project.html?id=01'" class="btn btn-success w-100"><i class="bi bi-cart-plus"></i> Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1jwFY-viwvRfH8KmDH5lPPCaUPtnRhKdlkX5uE-uygm4gQto35TcoVk4QtSStsB-J3kg&usqp=CAU" alt="Zanahorias" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Zanahorias Frescas</h5>
+                            <p class="card-text text-success fw-bold">S/ 3.50 / kg</p>
+                            <button onclick="window.location.href='project.html?id=09'" class="btn btn-success w-100"><i class="bi bi-cart-plus"></i> Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwzztAeKQsPsXiRj2JP3wXMv8Fmy1Unt0a8A&s" alt="Naranjas" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Naranjas Dulces</h5>
+                            <p class="card-text text-success fw-bold">S/ 6.00 / kg</p>
+                            <button onclick="window.location.href='project.html?id=03'" class="btn btn-success w-100"><i class="bi bi-cart-plus"></i> Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDDEwt9epgsbNR_1iE6MWyzo9wBhv1J1gwxw&s" alt="Tomates" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Tomates</h5>
+                            <p class="card-text text-success fw-bold">S/ 3.50 / kg</p>
+                            <button onclick="window.location.href='project.html?id=12'" class="btn btn-success w-100"><i class="bi bi-cart-plus"></i> Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ofertas -->
+    <section id="ofertas" class="py-5 bg-warning text-dark">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Ofertas Especiales</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card position-relative">
+                        <span class="offer-badge">20% OFF</span>
+                        <img src="https://poise.ro/wp-content/uploads/2021/08/mixed-fruits-with-apple-banana-orange-other.jpg" alt="Oferta Frutas" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Pack de Frutas Mixtas</h5>
+                            <p class="text-danger fw-bold">S/ 15.00 (antes S/ 18.75)</p>
+                            <button onclick="window.location.href='project.html?id=25'" class="btn btn-danger w-100">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card position-relative">
+                        <span class="offer-badge">15% OFF</span>
+                        <img src="https://image.made-in-china.com/251f0j00OYGUKpVMsElD/made-in-china.jpg" alt="Oferta Verduras" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Kit de Verduras Semanal</h5>
+                            <p class="text-danger fw-bold">S/ 12.00 (antes S/ 14.00)</p>
+                            <button onclick="window.location.href='project.html?id=26'" class="btn btn-danger w-100">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card position-relative">
+                        <span class="offer-badge">25% OFF</span>
+                        <img src="https://thumbs.dreamstime.com/b/caja-con-verduras-y-frutas-en-un-campo-de-cultivo-alimentaci%C3%B3n-saludable-agricultura-org%C3%A1nica-concepto-espacio-copia-para-texto-212395605.jpg" alt="Oferta Orgánicos" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Caja Orgánica Familiar</h5>
+                            <p class="text-danger fw-bold">S/ 25.00 (antes S/ 33.00)</p>
+                            <button onclick="window.location.href='project.html?id=27'" class="btn btn-danger w-100">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Marketig-Organic</h5>
+                    <p>Frutas y verduras frescas del campo peruano. Calidad garantizada.</p>
+                </div>
+                <div class="col-md-3">
+                </div>
+                <div class="col-md-3">
+                    <a href="form.html">
+                        <h6>Contacto</h6>
+                    </a>
+                    <p>Email: info@marketig-organic.com<br>Tel: +51 970 462 805<br>Piura, Perú</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2025 Marketig-Organic. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

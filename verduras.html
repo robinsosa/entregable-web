@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Frutas - Marketig-Organic</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!--favicon-->
+    <link rel="shortcut icon" href="img-svg/favicon.svg" type="image/x-icon">
+    <!--Tipografia-->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .product-card {
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+        
+        .price {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #02360e;
+        }
+        .navbar-brand {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .nav-link, .form-control, .btn {
+        font-family: 'Open Sans', sans-serif;}
+        .text-purpura{
+            color: purple;
+        }
+        section {
+            scroll-margin-top: 80px;}
+        .btn-verdeClaro{
+            background-color: rgb(44, 230, 38);
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand text-purpura fw-bold" href="index.html">
+            <img src="img-svg/favicon.svg" alt="logo" width="32" height="32">
+            Marketig-Organic
+        </a>
+
+        <!-- Barra de búsqueda -->
+        <form class="d-flex mx-auto w-75" style="max-width:650px;">
+            <div class="input-group input-group-lg shadow-sm">
+                <input type="search" 
+                       class="form-control border-0 rounded-start" 
+                       placeholder="No disponible..." 
+                       aria-label="Buscar">
+                <button class="btn btn-light border-0 rounded-end" type="submit">
+                    <i class="bi bi-search text-success "></i>
+                </button>
+            </div>
+        </form> 
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a href="#Inicio" class="nav-link text-purpura">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacto" class="nav-link text-purpura">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </nav>
+
+    <div class="container my-5" id="Inicio">
+        <h2 class="text-center mb-4 fw-bold text-purpura">Catálogo de Frutas Frescas</h2>
+        <p class="text-center text-muted text-light mb-5">Descubre nuestra selección de frutas frescas y de temporada. ¡Calidad garantizada!</p>
+        <div class="row g-4">
+            <!-- Producto 9-->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq1Zc0UCrkNa3ypPl63c6psFi6FD86GsnuEA&s" class="card-img-top" alt="Zanahorias">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Zanahorias</h5>
+                        <p class="card-text">Frescas y crocantes, perfectas para ensaladas y jugos.</p>
+                        <div class="price">S/ 3.50 / kg</div>
+                        <button onclick="window.location.href='project.html?id=09'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 10-->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzm2noNkfiyzRuRWkrOcZW4TJDdPZdw2k5cQ&s" class="card-img-top" alt="Brocoli">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Brocoli</h5>
+                        <p class="card-text">Verde intenso y nutritivo, excelente para sopas y salteados.</p>
+                        <div class="price">S/ 4.50 / docena</div>
+                        <button onclick="window.location.href='project.html?id=10'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 11-->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQvg9c51QIHZ6vq4JY8QULS6_PkLAGjcXtOw&s" class="card-img-top" alt="Apios">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Apios</h5>
+                        <p class="card-text">Fresco y crujiente, ideal para ensaladas y jugos detox.</p>
+                        <div class="price">S/ 2.80 / kg</div>
+                        <button onclick="window.location.href='project.html?id=11'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 12 -->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://image.tuasaude.com/media/article/cd/dd/beneficios-do-tomate_14243.jpg?width=686&height=487" class="card-img-top" alt="Tomates">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Tomates</h5>
+                        <p class="card-text">Rojos y jugosos, ideales para ensaladas y salsas.</p>
+                        <div class="price">S/ 3.50 / kg</div>
+                        <button onclick="window.location.href='project.html?id=12'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 13 -->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkIixmqAsFjkuIl2t0oY-EoehG1LpZ3IsWpA&s" class="card-img-top" alt="Espinacas">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Espinacas</h5>
+                        <p class="card-text">Tiernas y frescas, llenas de hierro y vitaminas.</p>
+                        <div class="price">S/ 2.50 / unidad</div>
+                        <button onclick="window.location.href='project.html?id=13'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 14 -->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5SPxlWowvVAcyoOJKkC_cnVdn_uPDlN2tYw&s" class="card-img-top" alt="Calabazas">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Calabazas</h5>
+                        <p class="card-text">Ideales para cremas, sopas y postres saludables.</p>
+                        <div class="price">S/ 4.00 / unidad</div>
+                        <button onclick="window.location.href='project.html?id=14'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 15-->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs30p4_KegUNMY9Opp73_QAjdOgg7HxkfoYA&s" class="card-img-top" alt="Remolachas">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Remolachas</h5>
+                        <p class="card-text">Tiernas y dulces, excelentes para ensaladas y jugos.</p>
+                        <div class="price">S/ 3.00 / kg</div>
+                        <button onclick="window.location.href='project.html?id=15'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Producto 16 -->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <div class="card product-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyGFvXl8au-Pw-oLFErYaye6CmS2vqzjHOCA&s" class="card-img-top" alt="Espárragos">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Espárragos</h5>
+                        <p class="card-text">Frescos y tiernos, perfectos para acompañar carnes o ensaladas.</p>
+                        <div class="price">S/ 9.50 / kg</div>
+                        <button onclick="window.location.href='project.html?id=16'" class="btn btn-verdeClaro mt-auto">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="index.html" class="btn btn-secondary btn-lg">Regresar</a>
+        </div>
+    </div>
+
+    <footer id="contacto" class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Marketig-Organic</h5>
+                    <p>Frutas y verduras frescas del campo peruano. Calidad garantizada.</p>
+                </div>
+                <div class="col-md-3">
+                </div>
+                <div class="col-md-3">
+                    <a href="form.html">
+                        <h6>Contacto</h6>
+                    </a>
+                    <p>Email: info@marketig-organic.com<br>Tel: +51 970 462 805<br>Piura, Perú</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2025 Marketig-Organic. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
